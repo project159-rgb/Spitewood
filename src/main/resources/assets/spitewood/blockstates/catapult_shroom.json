@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "alignment=wild,compressed=false": {
+      "model": "spitewood:block/catapult_shroom"
+    },
+    "alignment=wild,compressed=true": {
+      "model": "spitewood:block/catapult_shroom_compressed"
+    },
+    "alignment=temp,compressed=false": {
+      "model": "spitewood:block/catapult_shroom"
+    },
+    "alignment=temp,compressed=true": {
+      "model": "spitewood:block/catapult_shroom_compressed"
+    },
+    "alignment=permanent,compressed=false": {
+      "model": "spitewood:block/catapult_shroom"
+    },
+    "alignment=permanent,compressed=true": {
+      "model": "spitewood:block/catapult_shroom_compressed"
+    }
+  }
+}

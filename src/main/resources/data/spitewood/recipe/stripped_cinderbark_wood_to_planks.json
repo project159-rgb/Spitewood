@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    {
+      "item": "spitewood:stripped_cinderbark_wood"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "spitewood:cinderbark_planks"
+  }
+}

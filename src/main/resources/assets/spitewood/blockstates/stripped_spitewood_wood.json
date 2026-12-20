@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "spitewood:block/stripped_spitewood_wood",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "spitewood:block/stripped_spitewood_wood"
+    },
+    "axis=z": {
+      "model": "spitewood:block/stripped_spitewood_wood",
+      "x": 90
+    }
+  }
+}

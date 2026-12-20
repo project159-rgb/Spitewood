@@ -1,0 +1,40 @@
+{
+  "variants": {
+    "alignment=wild,holding=false,tip=false": {
+      "model": "spitewood:block/hanging_grapple_vine"
+    },
+    "alignment=wild,holding=true,tip=false": {
+      "model": "spitewood:block/hanging_grapple_vine"
+    },
+    "alignment=wild,holding=false,tip=true": {
+      "model": "spitewood:block/hanging_grapple_vine_tip"
+    },
+    "alignment=wild,holding=true,tip=true": {
+      "model": "spitewood:block/hanging_grapple_vine_holding"
+    },
+    "alignment=temp,holding=false,tip=false": {
+      "model": "spitewood:block/hanging_grapple_vine"
+    },
+    "alignment=temp,holding=true,tip=false": {
+      "model": "spitewood:block/hanging_grapple_vine"
+    },
+    "alignment=temp,holding=false,tip=true": {
+      "model": "spitewood:block/hanging_grapple_vine_tip"
+    },
+    "alignment=temp,holding=true,tip=true": {
+      "model": "spitewood:block/hanging_grapple_vine_holding"
+    },
+    "alignment=permanent,holding=false,tip=false": {
+      "model": "spitewood:block/hanging_grapple_vine"
+    },
+    "alignment=permanent,holding=true,tip=false": {
+      "model": "spitewood:block/hanging_grapple_vine"
+    },
+    "alignment=permanent,holding=false,tip=true": {
+      "model": "spitewood:block/hanging_grapple_vine_tip"
+    },
+    "alignment=permanent,holding=true,tip=true": {
+      "model": "spitewood:block/hanging_grapple_vine_holding"
+    }
+  }
+}

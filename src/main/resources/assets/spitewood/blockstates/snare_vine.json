@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "alignment=wild,snared=false": {
+      "model": "spitewood:block/snare_vine"
+    },
+    "alignment=wild,snared=true": {
+      "model": "spitewood:block/snare_vine_snared"
+    },
+    "alignment=temp,snared=false": {
+      "model": "spitewood:block/snare_vine"
+    },
+    "alignment=temp,snared=true": {
+      "model": "spitewood:block/snare_vine_snared"
+    },
+    "alignment=permanent,snared=false": {
+      "model": "spitewood:block/snare_vine"
+    },
+    "alignment=permanent,snared=true": {
+      "model": "spitewood:block/snare_vine_snared"
+    }
+  }
+}

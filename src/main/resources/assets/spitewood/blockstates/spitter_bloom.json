@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "alignment=wild": {
+      "model": "spitewood:block/spitter_bloom"
+    },
+    "alignment=temp": {
+      "model": "spitewood:block/spitter_bloom"
+    },
+    "alignment=permanent": {
+      "model": "spitewood:block/spitter_bloom"
+    }
+  }
+}

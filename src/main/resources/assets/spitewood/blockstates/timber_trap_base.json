@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "triggered=false": {
+      "model": "spitewood:block/timber_trap_base"
+    },
+    "triggered=true": {
+      "model": "spitewood:block/timber_trap_base_triggered"
+    }
+  }
+}

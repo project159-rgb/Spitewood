@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    {
+      "item": "spitewood:spitewood_log"
+    }
+  ],
+  "result": {
+    "id": "spitewood:spitewood_planks",
+    "count": 4
+  }
+}

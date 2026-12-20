@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "spitewood:cinderbark_door"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_ingredient": {
+      "conditions": {
+        "items": [
+          {
+            "items": "spitewood:cinderbark_planks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_ingredient"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "spitewood:cinderbark_door"
+    ]
+  }
+}

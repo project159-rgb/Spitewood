@@ -1,0 +1,58 @@
+{
+  "parent": "spitewood:spite_alchemy",
+  "display": {
+    "icon": {
+      "id": "spitewood:vortex_bloom"
+    },
+    "title": {
+      "translate": "advancement.spitewood.sentinel_garden.title"
+    },
+    "description": {
+      "translate": "advancement.spitewood.sentinel_garden.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "lock_sentinel_trap": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "spitewood:slap_bush",
+                  "spitewood:spitter_bloom",
+                  "spitewood:vortex_bloom",
+                  "spitewood:snare_vine",
+                  "spitewood:catapult_shroom",
+                  "spitewood:gloom_puffshroom",
+                  "spitewood:axe_stump",
+                  "spitewood:hanging_grapple_vine"
+                ],
+                "state": {
+                  "alignment": "temp"
+                }
+              }
+            }
+          },
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": "minecraft:bone_meal"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "lock_sentinel_trap"
+    ]
+  ]
+}

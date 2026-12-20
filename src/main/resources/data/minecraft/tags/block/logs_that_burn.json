@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "spitewood:spitewood_log",
+    "spitewood:stripped_spitewood_log",
+    "spitewood:spitewood_wood",
+    "spitewood:stripped_spitewood_wood",
+    "spitewood:cinderbark_log",
+    "spitewood:stripped_cinderbark_log",
+    "spitewood:cinderbark_wood",
+    "spitewood:stripped_cinderbark_wood"
+  ]
+}

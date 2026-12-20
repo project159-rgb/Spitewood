@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "alignment=wild": {
+      "model": "spitewood:block/slap_bush"
+    },
+    "alignment=temp": {
+      "model": "spitewood:block/slap_bush"
+    },
+    "alignment=permanent": {
+      "model": "spitewood:block/slap_bush"
+    }
+  }
+}

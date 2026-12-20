@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "spitewood:block/stripped_spitewood_log_top",
+    "side": "spitewood:block/stripped_spitewood_log"
+  }
+}

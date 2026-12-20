@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "alignment=wild,puffed=false": {
+      "model": "spitewood:block/gloom_puffshroom"
+    },
+    "alignment=wild,puffed=true": {
+      "model": "spitewood:block/gloom_puffshroom_puffed"
+    },
+    "alignment=temp,puffed=false": {
+      "model": "spitewood:block/gloom_puffshroom"
+    },
+    "alignment=temp,puffed=true": {
+      "model": "spitewood:block/gloom_puffshroom_puffed"
+    },
+    "alignment=permanent,puffed=false": {
+      "model": "spitewood:block/gloom_puffshroom"
+    },
+    "alignment=permanent,puffed=true": {
+      "model": "spitewood:block/gloom_puffshroom_puffed"
+    }
+  }
+}

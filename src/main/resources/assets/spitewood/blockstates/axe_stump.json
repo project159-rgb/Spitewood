@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "alignment=wild": {
+      "model": "spitewood:block/axe_stump"
+    },
+    "alignment=temp": {
+      "model": "spitewood:block/axe_stump"
+    },
+    "alignment=permanent": {
+      "model": "spitewood:block/axe_stump"
+    }
+  }
+}

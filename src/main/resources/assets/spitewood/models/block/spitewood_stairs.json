@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "spitewood:block/spitewood_planks",
+    "side": "spitewood:block/spitewood_planks",
+    "top": "spitewood:block/spitewood_planks"
+  }
+}

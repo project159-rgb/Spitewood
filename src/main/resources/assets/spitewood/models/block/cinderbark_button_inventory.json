@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button_inventory",
+  "textures": {
+    "texture": "spitewood:block/cinderbark_planks"
+  }
+}

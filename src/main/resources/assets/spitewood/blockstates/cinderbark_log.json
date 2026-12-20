@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "spitewood:block/cinderbark_log_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "spitewood:block/cinderbark_log"
+    },
+    "axis=z": {
+      "model": "spitewood:block/cinderbark_log_horizontal",
+      "x": 90
+    }
+  }
+}

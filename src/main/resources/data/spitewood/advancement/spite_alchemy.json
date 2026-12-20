@@ -1,0 +1,69 @@
+{
+  "parent": "spitewood:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:brewing_stand"
+    },
+    "title": {
+      "translate": "advancement.spitewood.spite_alchemy.title"
+    },
+    "description": {
+      "translate": "advancement.spitewood.spite_alchemy.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_steadfast": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "spitewood:steadfast": {}
+        }
+      }
+    },
+    "has_unsteady": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "spitewood:unsteady": {}
+        }
+      }
+    },
+    "has_thornskin": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "spitewood:thornskin": {}
+        }
+      }
+    },
+    "has_bait": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "spitewood:bait": {}
+        }
+      }
+    },
+    "has_sentinel": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "spitewood:sentinel": {}
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_steadfast",
+      "has_unsteady",
+      "has_thornskin",
+      "has_bait",
+      "has_sentinel"
+    ]
+  ]
+}

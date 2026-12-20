@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "spitewood:vortex_bloom",
+          "functions": [
+            {
+              "function": "minecraft:copy_state",
+              "block": "spitewood:vortex_bloom",
+              "properties": [
+                "alignment"
+              ],
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "spitewood:vortex_bloom",
+                  "properties": {
+                    "alignment": "permanent"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

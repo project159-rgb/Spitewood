@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "alignment=wild,closed=false": {
+      "model": "spitewood:block/vortex_bloom"
+    },
+    "alignment=wild,closed=true": {
+      "model": "spitewood:block/vortex_bloom_closed"
+    },
+    "alignment=temp,closed=false": {
+      "model": "spitewood:block/vortex_bloom"
+    },
+    "alignment=temp,closed=true": {
+      "model": "spitewood:block/vortex_bloom_closed"
+    },
+    "alignment=permanent,closed=false": {
+      "model": "spitewood:block/vortex_bloom"
+    },
+    "alignment=permanent,closed=true": {
+      "model": "spitewood:block/vortex_bloom_closed"
+    }
+  }
+}

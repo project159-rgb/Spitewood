@@ -1,0 +1,22 @@
+{
+  "values": {
+    "spitewood:spitewood_sapling": { "chance": 0.3 },
+    "spitewood:ambush_sapling": { "chance": 0.3 },
+    "spitewood:spite_apple_sapling": { "chance": 0.3 },
+    "spitewood:timber_trap_sapling": { "chance": 0.3 },
+    "spitewood:cinderbark_sapling": { "chance": 0.3 },
+    "spitewood:spitewood_leaves": { "chance": 0.3 },
+    "spitewood:cinderbark_leaves": { "chance": 0.3 },
+    "spitewood:bait_berry": { "chance": 0.3 },
+    "spitewood:catapult_shroom": { "chance": 0.65 },
+    "spitewood:snare_vine": { "chance": 0.65 },
+    "spitewood:slap_bush": { "chance": 0.65 },
+    "spitewood:spitter_bloom": { "chance": 0.65 },
+    "spitewood:bait_berry_bush": { "chance": 0.65 },
+    "spitewood:spite_apple_cluster": { "chance": 0.65 },
+    "spitewood:vortex_bloom": { "chance": 0.65 },
+    "spitewood:cinderbark_pod": { "chance": 0.65 },
+    "spitewood:gloom_puffshroom": { "chance": 0.65 },
+    "spitewood:hanging_grapple_vine": { "chance": 0.65 }
+  }
+}

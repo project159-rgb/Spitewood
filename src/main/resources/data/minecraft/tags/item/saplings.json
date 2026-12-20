@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "spitewood:spitewood_sapling",
+    "spitewood:ambush_sapling",
+    "spitewood:spite_apple_sapling",
+    "spitewood:timber_trap_sapling",
+    "spitewood:cinderbark_sapling"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "parent": "spitewood:root",
+  "display": {
+    "icon": {
+      "id": "spitewood:cinderbark_log"
+    },
+    "title": {
+      "translate": "advancement.spitewood.ancient_depths.title"
+    },
+    "description": {
+      "translate": "advancement.spitewood.ancient_depths.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "in_ancient_spitewood": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "spitewood:ancient_spitewood"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "in_ancient_spitewood"
+    ]
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "values": {
+    "spitewood:spitewood_fence_gate": { "burn_time": 300 },
+    "spitewood:cinderbark_fence_gate": { "burn_time": 300 }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "disarmed=false": {
+      "model": "spitewood:block/ambush_tree_core"
+    },
+    "disarmed=true": {
+      "model": "spitewood:block/ambush_tree_core_disarmed"
+    }
+  }
+}

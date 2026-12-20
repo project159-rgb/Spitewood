@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "spitewood:block/spite_apple_cluster_stage0"
+    },
+    "age=1": {
+      "model": "spitewood:block/spite_apple_cluster_stage1"
+    },
+    "age=2": {
+      "model": "spitewood:block/spite_apple_cluster_stage2"
+    }
+  }
+}

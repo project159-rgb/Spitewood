@@ -1,0 +1,35 @@
+{
+  "parent": "spitewood:beetle_crusher",
+  "display": {
+    "icon": {
+      "id": "spitewood:bark_boots"
+    },
+    "title": {
+      "translate": "advancement.spitewood.forest_walker.title"
+    },
+    "description": {
+      "translate": "advancement.spitewood.forest_walker.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_bark_boots": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "spitewood:bark_boots"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_bark_boots"
+    ]
+  ]
+}

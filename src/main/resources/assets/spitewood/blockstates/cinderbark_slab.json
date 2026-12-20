@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "spitewood:block/cinderbark_slab"
+    },
+    "type=double": {
+      "model": "spitewood:block/cinderbark_planks"
+    },
+    "type=top": {
+      "model": "spitewood:block/cinderbark_slab_top"
+    }
+  }
+}

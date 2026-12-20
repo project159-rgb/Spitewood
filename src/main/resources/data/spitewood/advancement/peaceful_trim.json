@@ -1,0 +1,46 @@
+{
+  "parent": "spitewood:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:shears"
+    },
+    "title": {
+      "translate": "advancement.spitewood.peaceful_trim.title"
+    },
+    "description": {
+      "translate": "advancement.spitewood.peaceful_trim.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "disarm_ambush_tree": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "spitewood:ambush_tree_core"
+              }
+            }
+          },
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": "#c:tools/shear"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "disarm_ambush_tree"
+    ]
+  ]
+}
